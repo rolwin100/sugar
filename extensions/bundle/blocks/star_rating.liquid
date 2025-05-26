@@ -1,0 +1,14 @@
+{% comment %} <link rel="stylesheet" href="{{ 'main.css' | asset_url }}"> {% endcomment %}
+<div id="sugar-daddy" class="sd"></div>
+<script src="{{ 'main.js' | asset_url }}" defer="defer"></script>
+
+{% schema %}
+{
+  "name": "Sugar Daddy - Bundles",
+  "target": "section",
+  "settings": [
+    { "type": "product", "id": "product", "label": "product", "autofill": true },
+    { "type": "color", "id": "colour", "label": "Star Colour", "default": "#ff0000" }
+  ]
+}
+{% endschema %}
